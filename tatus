@@ -1,0 +1,23 @@
+[33mcommit 215223c6c414e25cc9ca2da6a41e8b8c7370c59f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Gen <ponomorev2090-afk>
+Date:   Fri Nov 27 13:57:57 2026 +0500
+
+    Этап 3: добавил еду и рост змейки
+
+[33mcommit 4a80b7088ad9c8f8facb59fa7823fb4caf1383ac[m[33m ([m[1;32mfeature/snake-body[m[33m)[m
+Author: Gen <ponomorev2090-afk>
+Date:   Fri Nov 27 13:37:22 2026 +0500
+
+    Этап 2: добавил хвост в виде списка
+
+[33mcommit eb83593be98c5b8d695cad1debf1c3382dc73781[m
+Author: Gen <ponomorev2090-afk>
+Date:   Fri Nov 27 13:33:44 2026 +0500
+
+    Этап 1: добавил движущуюся голову и границы
+
+[33mcommit c78d16715070f4fe8c07f1e3722502ba0d29da72[m
+Author: Gen <ponomorev2090-afk>
+Date:   Fri Nov 27 13:26:57 2026 +0500
+
+    Initial commit
