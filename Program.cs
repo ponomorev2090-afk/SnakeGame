@@ -1,5 +1,4 @@
-﻿Console.WriteLine("Hello, World!");
-using System;
+﻿using System;
 using System.Threading; // Нужен для задержки Thread.Sleep
 
 class Program
